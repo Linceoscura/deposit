@@ -1,0 +1,82 @@
+[
+  {
+    "nome": "Mario",
+    "cognome": "Rossi",
+    "email": "mario.rossi@example.com",
+    "telefono": "+39 011 1234567",
+    "indirizzo": "Via Roma 10, Torino",
+    "codice_fiscale": "RSSMRA80A01L219Y"
+  },
+  {
+    "nome": "Giulia",
+    "cognome": "Bianchi",
+    "email": "giulia.bianchi@example.com",
+    "telefono": "+39 02 7654321",
+    "indirizzo": "Corso Vittorio Emanuele 5, Milano",
+    "codice_fiscale": "BNCHGL85B41F205Z"
+  },
+  {
+    "nome": "Luca",
+    "cognome": "Verdi",
+    "email": "luca.verdi@example.com",
+    "telefono": "+39 06 1122334",
+    "indirizzo": "Via dei Fori Imperiali 1, Roma",
+    "codice_fiscale": "VRDLCU90C02H501A"
+  },
+  {
+    "nome": "Francesca",
+    "cognome": "Neri",
+    "email": "francesca.neri@example.com",
+    "telefono": "+39 081 5566778",
+    "indirizzo": "Via Toledo 100, Napoli",
+    "codice_fiscale": "NREFNC92D43F839B"
+  },
+  {
+    "nome": "Alessandro",
+    "cognome": "Gialli",
+    "email": "alessandro.gialli@example.com",
+    "telefono": "+39 055 9988776",
+    "indirizzo": "Piazza della Signoria 15, Firenze",
+    "codice_fiscale": "GLLLSN88E05D612C"
+  },
+  {
+    "nome": "Elena",
+    "cognome": "Viola",
+    "email": "elena.viola@example.com",
+    "telefono": "+39 051 4433221",
+    "indirizzo": "Via Indipendenza 20, Bologna",
+    "codice_fiscale": "VLILNE82F42A944D"
+  },
+  {
+    "nome": "Roberto",
+    "cognome": "Blu",
+    "email": "roberto.blu@example.com",
+    "telefono": "+39 070 6655443",
+    "indirizzo": "Via Roma 50, Cagliari",
+    "codice_fiscale": "BLURRT75G03B354E"
+  },
+  {
+    "nome": "Chiara",
+    "cognome": "Arancioni",
+    "email": "chiara.arancioni@example.com",
+    "telefono": "+39 091 2233445",
+    "indirizzo": "Via Libertà 12, Palermo",
+    "codice_fiscale": "RNCCHR95H45G273F"
+  },
+  {
+    "nome": "Stefano",
+    "cognome": "Marroni",
+    "email": "stefano.marroni@example.com",
+    "telefono": "+39 010 8877665",
+    "indirizzo": "Via XX Settembre 3, Genova",
+    "codice_fiscale": "MRRSFN78I04D969G"
+  },
+  {
+    "nome": "Silvia",
+    "cognome": "Rosa",
+    "email": "silvia.rosa@example.com",
+    "telefono": "+39 045 5544332",
+    "indirizzo": "Corso Porta Nuova 8, Verona",
+    "codice_fiscale": "RSOSLV87L46L781H"
+  }
+]

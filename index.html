@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubrica Contatti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>I Nostri Contatti</h1>
+    </header>
+
+    <main id="contacts-container" class="contacts-grid">
+        <!-- I contatti verranno inseriti qui dal JavaScript -->
+        <p style="text-align: center; grid-column: 1 / -1;">Caricamento contatti...</p>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetch('contacts.json')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Errore nel caricamento del file JSON');
+                    }
+                    return response.json();
+                })
+                .then(contacts => {
+                    const container = document.getElementById('contacts-container');
+                    container.innerHTML = ''; // Svuota il messaggio di caricamento
+
+                    contacts.forEach(contact => {
+                        const card = document.createElement('div');
+                        card.className = 'contact-card';
+
+                        card.innerHTML = `
+                            <h2>${contact.nome} ${contact.cognome}</h2>
+                            <div class="contact-info">
+                                <p><strong>Email</strong> <span>${contact.email}</span></p>
+                                <p><strong>Telefono</strong> <span>${contact.telefono}</span></p>
+                                <p><strong>Indirizzo</strong> <span>${contact.indirizzo}</span></p>
+                                <p><strong>Codice Fiscale</strong> <span>${contact.codice_fiscale}</span></p>
+                            </div>
+                        `;
+                        container.appendChild(card);
+                    });
+                })
+                .catch(error => {
+                    console.error('Si è verificato un problema:', error);
+                    const container = document.getElementById('contacts-container');
+                    container.innerHTML = `<p style="color: red; text-align: center; grid-column: 1 / -1;">Errore nel caricamento dei dati: ${error.message}</p>`;
+                });
+        });
+    </script>
+</body>
+</html>
